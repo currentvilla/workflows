@@ -1,1 +1,3 @@
 # workflows
+GitHubActionsのワークフロー機能のテスト
+-GitHubのチュートリアルに習い実践
